@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca de Componentes UI - Rescate Animal</title>
+
+    <!-- Conexión con el archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <h1>Biblioteca de Componentes UI</h1>
+        <p>Sistema de Gestión de Rescate Animal</p>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN DE BOTONES -->
+        <section>
+            <h2>Botones</h2>
+
+            <p>Ejemplos de botones reutilizables:</p>
+
+            <button class="button-primary">
+                Registrar animal
+            </button>
+
+            <button class="button-secondary">
+                Ver información
+            </button>
+
+            <button class="button-danger">
+                Eliminar registro
+            </button>
+        </section>
+
+
+        <!-- SECCIÓN DE FORMULARIOS -->
+        <section>
+            <h2>Campos de formulario</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre del animal:</label>
+                    <input type="text" id="nombre"
+                    placeholder="Ingrese el nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="edad">Edad del animal:</label>
+                    <input type="number" id="edad"
+                    placeholder="Ingrese la edad">
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de animal:</label>
+
+                    <select id="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción:</label>
+
+                    <textarea id="descripcion"
+                    placeholder="Describa al animal"></textarea>
+                </div>
+
+            </form>
+        </section>
+
+
+        <!-- SECCIÓN DE TARJETAS DE ANIMALES -->
+        <section>
+            <h2>Tarjetas de animales</h2>
+
+            <div class="animal-container">
+
+                <!-- TARJETA DEL PERRO -->
+                <article class="animal-card">
+
+                    <div class="animal-image">🐶</div>
+
+                    <h3>Max</h3>
+
+                    <p><strong>Tipo:</strong> Perro</p>
+
+                    <p><strong>Edad:</strong> 2 años</p>
+
+                    <p>Animal rescatado que busca un hogar.</p>
+
+                    <button class="button-primary">
+                        Ver información
+                    </button>
+
+                </article>
+
+
+                <!-- TARJETA DEL GATO -->
+                <article class="animal-card">
+
+                    <div class="animal-image">🐱</div>
+
+                    <h3>Luna</h3>
+
+                    <p><strong>Tipo:</strong> Gato</p>
+
+                    <p><strong>Edad:</strong> 1 año</p>
+
+                    <p>Gatita tranquila que necesita una familia.</p>
+
+                    <button class="button-primary">
+                        Ver información
+                    </button>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN DE ETIQUETAS DE ESTADO -->
+        <section>
+            <h2>Etiquetas de estado</h2>
+
+            <h3>Nivel de urgencia</h3>
+
+            <span class="badge badge-high">
+                Urgencia alta
+            </span>
+
+            <span class="badge badge-medium">
+                Urgencia media
+            </span>
+
+            <span class="badge badge-low">
+                Urgencia baja
+            </span>
+
+            <h3>Estado del animal</h3>
+
+            <span class="badge badge-available">
+                Disponible
+            </span>
+
+            <span class="badge badge-adoption">
+                En adopción
+            </span>
+
+            <span class="badge badge-rescued">
+                Rescatado
+            </span>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Proyecto de Biblioteca de Componentes UI</p>
+    </footer>
+
+</body>
+</html>
+
